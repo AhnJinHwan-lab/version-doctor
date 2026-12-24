@@ -1,0 +1,14 @@
+{
+  "project_dir": "",
+  "python_envs": {
+    "shared": {"python": "", "user_site": true, "files": [], "extra": []}
+  },
+  "uv_tools": {
+    "headroom-ai": {
+      "imports": ["pandas", "sklearn", "transformers", "onnxruntime"],
+      "health": "http://127.0.0.1:8787/health"
+    }
+  },
+  "services": {},
+  "notes": []
+}
